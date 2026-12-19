@@ -66,7 +66,7 @@ class Game:
         self.rating = rating
         self.players_online = 0
         self.is_available = True
-     self. price = price
+     self.price = price
 
     def show_info(self):
         print("Назва:", self.title)
